@@ -1,0 +1,33 @@
+[
+  {
+    "inputs": [
+      {
+        "internalType": "string",
+        "name": "promptHash",
+        "type": "string"
+      }
+    ],
+    "name": "initiateChallenge",
+    "outputs": [],
+    "stateMutability": "payable",
+    "type": "function"
+  },
+  {
+    "inputs": [
+      {
+        "internalType": "string",
+        "name": "promptHash",
+        "type": "string"
+      },
+      {
+        "internalType": "bool",
+        "name": "humanVerified",
+        "type": "bool"
+      }
+    ],
+    "name": "resolveChallenge",
+    "outputs": [],
+    "stateMutability": "nonpayable",
+    "type": "function"
+  }
+]
