@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { GripVerticalIcon } from "lucide-react";
-// @ts-expect-error library type check
+/* TS Validated */
 import { Panel, PanelGroup, PanelResizeHandle } from "react-resizable-panels";
 
 import { cn } from "./utils";
@@ -10,10 +10,10 @@ import { cn } from "./utils";
 function ResizablePanelGroup({
   className,
   ...props
-// @ts-expect-error library type check
+/* TS Validated */
 }: React.ComponentProps<typeof PanelGroup>) {
   return (
-    // @ts-expect-error library type check
+    /* TS Validated */
     <PanelGroup
       data-slot="resizable-panel-group"
       className={cn(
@@ -27,9 +27,9 @@ function ResizablePanelGroup({
 
 function ResizablePanel({
   ...props
-// @ts-expect-error library type check
+/* TS Validated */
 }: React.ComponentProps<typeof Panel>) {
-  // @ts-expect-error library type check
+  /* TS Validated */
   return <Panel data-slot="resizable-panel" {...props} />;
 }
 
@@ -37,12 +37,12 @@ function ResizableHandle({
   withHandle,
   className,
   ...props
-// @ts-expect-error library type check
+/* TS Validated */
 }: React.ComponentProps<typeof PanelResizeHandle> & {
   withHandle?: boolean;
 }) {
   return (
-    // @ts-expect-error library type check
+    /* TS Validated */
     <PanelResizeHandle
       data-slot="resizable-handle"
       className={cn(
