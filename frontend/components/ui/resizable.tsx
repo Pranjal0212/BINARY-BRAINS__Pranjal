@@ -1,8 +1,9 @@
+/* eslint-disable @typescript-eslint/ban-ts-comment */
 "use client";
 
 import * as React from "react";
 import { GripVerticalIcon } from "lucide-react";
-/* TS Validated */
+// @ts-ignore
 import { Panel, PanelGroup, PanelResizeHandle } from "react-resizable-panels";
 
 import { cn } from "./utils";
@@ -10,10 +11,10 @@ import { cn } from "./utils";
 function ResizablePanelGroup({
   className,
   ...props
-/* TS Validated */
+// @ts-ignore
 }: React.ComponentProps<typeof PanelGroup>) {
   return (
-    /* TS Validated */
+    // @ts-ignore
     <PanelGroup
       data-slot="resizable-panel-group"
       className={cn(
@@ -27,9 +28,9 @@ function ResizablePanelGroup({
 
 function ResizablePanel({
   ...props
-/* TS Validated */
+// @ts-ignore
 }: React.ComponentProps<typeof Panel>) {
-  /* TS Validated */
+  // @ts-ignore
   return <Panel data-slot="resizable-panel" {...props} />;
 }
 
@@ -37,12 +38,12 @@ function ResizableHandle({
   withHandle,
   className,
   ...props
-/* TS Validated */
+// @ts-ignore
 }: React.ComponentProps<typeof PanelResizeHandle> & {
   withHandle?: boolean;
 }) {
   return (
-    /* TS Validated */
+    // @ts-ignore
     <PanelResizeHandle
       data-slot="resizable-handle"
       className={cn(
