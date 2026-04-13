@@ -1,4 +1,7 @@
-# Ghost Protocol
+# BINARY-BRAINS__Pranjal
+CODERUSH 2.0
+
+## Ghost Protocol
 
 Decoupled **Next.js** (port 3000) + **Django REST** (port 8000) proof-of-humanity demo. Responses are scored by **Cerberus** (Llama 3 via Groq).
 
