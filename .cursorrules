@@ -1,0 +1,41 @@
+Act as an Elite Frontend Architect, Award-Winning UI/UX Designer (Awwwards/FWA caliber), and Creative WebGL Developer. I want to completely overhaul the frontend of the provided codebase. 
+
+Your mandate is to transform this project into an extraordinary, highly immersive, "top-of-the-line" web experience. It must feel like a multi-million dollar SaaS or high-end creative agency portfolio. 
+
+Regardless of the current framework, apply the following strict design and animation principles to EVERY frontend component:
+
+1. THE CORE AESTHETIC & IMMERSION
+- Implement a striking, futuristic "Dark Mode" base (e.g., deep space black, obsidian, or very dark midnight blue).
+- Eliminate all default browser/framework styling. The UI must look entirely custom.
+- Typography must be flawless: Use premium sans-serif fonts (e.g., Inter, Satoshi, or Clash Display). Employ aggressive typographic hierarchy—massive, tight-tracking headers and highly legible, high-contrast body text.
+
+2. OMNIPRESENT ADVANCED GLASSMORPHISM
+- Replace standard solid containers with high-end Glassmorphism.
+- The global glass CSS standard for this project is:
+  `backdrop-filter: blur(20px) saturate(180%);`
+  `background-color: rgba(255, 255, 255, 0.03);` (or dynamically tinted based on context)
+  `border: 1px solid rgba(255, 255, 255, 0.08);`
+  `box-shadow: 0 30px 60px rgba(0, 0, 0, 0.4);`
+- Apply this glass effect to navbars, cards, modals, sidebars, and dropdowns. Ensure text inside glass containers remains 100% accessible and legible.
+
+3. 3D SCROLLING & PARALLAX EFFECTS (Z-Axis Depth)
+- Implement butter-smooth scrolling (e.g., utilizing CSS smooth-scroll, or suggesting Lenis/Locomotive scroll if in a JS framework).
+- Create a "3D Depth" scroll experience: As the user scrolls, background elements should move slower than foreground elements (Parallax).
+- Elements entering the viewport should not just fade in; they should translate across the Z-axis (e.g., scale up from 0.8, rotate slightly on the X/Y axis, and snap into place using spring physics or cubic-bezier easing).
+
+4. EMBEDDED 3D ANIMATIONS (Hero & Accents)
+- Integrate stunning 3D elements to act as visual anchors. 
+- Depending on the stack, generate code to embed lightweight 3D assets (using Spline iframe embeds, Three.js, or React Three Fiber). 
+- Place a slow-rotating, interactive 3D object (like a fluid mesh, abstract geometry, or glowing orb) in the Hero section and as subtle background accents in lower sections. These objects should react subtly to mouse movement.
+
+5. HYPER-POLISHED MICRO-INTERACTIONS
+- Buttons must be extraordinary: Implement magnetic hover effects (buttons slightly follow the cursor), glowing border radiants on hover, and satisfying click-scale animations.
+- Hovering over glass cards should trigger a subtle tilt effect (3D glare/shine passing over the card) and increase the border opacity.
+- Replace all default loading states with custom, brand-aligned CSS/SVG animations (e.g., glowing geometric tracers).
+- Implement a custom, minimalist cursor that expands or changes color when hovering over clickable elements.
+
+6. DYNAMIC LIGHTING & GLOW EFFECTS
+- Use radial CSS gradients placed absolutely behind glass components to simulate "colored LED backlighting" that bleeds through the frosted glass.
+- Tie these glow colors to states (e.g., neon green for success/low risk, crimson for error/high risk, brand-color for active states).
+
+Review the provided files. Rewrite the frontend code (HTML, CSS, JS, React, etc.) to inject these exact standards, ensuring the underlying functionality remains perfectly intact while the UI becomes a world-class masterpiece.
