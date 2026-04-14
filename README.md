@@ -6,7 +6,7 @@
 A proof-of-humanity system where users must outwit an AI discriminator to prove biological intelligence. Unlike traditional CAPTCHAs (which bots now solve better than humans), **Ghost Protocol** inverts the paradigm: humans become the adversarial attackers, crafting responses that exploit the cognitive gaps between LLMs and biological minds.
 
 **The Thesis:** What AI cannot fake, humans can create. By leveraging cultural nuance, emotional subtext, and intentional imperfection, humans prove sentience through creative failure modes that algorithms cannot easily replicate. "We didn't build a better CAPTCHA. We built a Turing Test that AI cannot pass."
-
+ 
 ---
 
 ## 🔬 System Architecture Overview
